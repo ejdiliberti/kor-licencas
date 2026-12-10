@@ -2,10 +2,10 @@
   "dados": {
     "produto": "Projeto Kor",
     "cliente": "xsports",
-    "licenciado": "idtv",
+    "licenciado": "IDTV",
     "estado": "ativa",
-    "emitido": "2026-11-27T16:39:08",
+    "emitido": "2026-12-10T08:14:41",
     "validade": "2027-12-31"
   },
-  "assinatura": "2a4cd6383e042da42aa69f1ebb15520be0a3c6b2c069b04dc51c2e968064bde0b24b7089ed85a2f2f37469919577ef93639586ca89d423d8c90eebcba0a0b40d"
+  "assinatura": "544469c84042718d73e643237dbd4c9e611ff4d01f3de27bbbbc1e6c5e2b9c9403e2a8e0f5b87a58572fe4d7644da1c58ff84452f7f78c0338036c4e9ffaaf03"
 }
